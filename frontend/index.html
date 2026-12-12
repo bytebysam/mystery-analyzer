@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mystery Analyzer | Investigation System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="brand">
+            <div class="logo">M<span>A</span></div>
+
+            <div>
+                <h2>Mystery Analyzer</h2>
+                <p>Investigation & Evidence System</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#cases">Case Files</a>
+            <a href="#evidence">Evidence</a>
+        </nav>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="intro" id="overview">
+
+            <div class="intro-text">
+
+                <p class="eyebrow">INVESTIGATION DIVISION / 001</p>
+
+                <h1>
+                    Every detail<br>
+                    <span>leaves a trace.</span>
+                </h1>
+
+                <p class="description">
+                    An analytical investigation system designed to
+                    organize evidence, examine suspects and reconstruct
+                    the events behind each case.
+                </p>
+
+                <a href="#cases" class="primary-button">
+                    Explore case files →
+                </a>
+
+            </div>
+
+            <div class="case-summary">
+
+                <p class="summary-label">CURRENT DATABASE</p>
+
+                <div class="summary-item">
+                    <span>Registered cases</span>
+                    <strong>01</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Evidence records</span>
+                    <strong id="evidence-count">00</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Identified suspects</span>
+                    <strong id="suspect-count">00</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Cases resolved</span>
+                    <strong>00</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="cases-section" id="cases">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">ARCHIVE / CASE MANAGEMENT</p>
+                    <h2>Case files</h2>
+                </div>
+
+                <span class="case-count">01 RECORD</span>
+
+            </div>
+
+
+            <article class="case-card">
+
+                <div class="case-number">CASE 001</div>
+
+                <div class="case-information">
+
+                    <h3>The Last Entry</h3>
+
+                    <p>
+                        An unresolved incident at a fictional engineering
+                        college. Examine the records, identify contradictions
+                        and reconstruct the events.
+                    </p>
+
+                    <div class="case-meta">
+                        <span>November 2014</span>
+                        <span>India</span>
+                        <span>Investigation pending</span>
+                    </div>
+
+                </div>
+
+                <div class="case-action">
+
+                    <span class="case-status">NOT STARTED</span>
+
+                    <button id="open-case" type="button">
+                        Open file →
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <section class="evidence-section" id="evidence">
+
+            <p class="eyebrow">INVESTIGATION RECORDS</p>
+
+            <h2>Evidence archive</h2>
+
+            <p>No evidence has been registered yet.</p>
+
+        </section>
+
+
+        <footer>
+            <p>MYSTERY ANALYZER</p>
+            <span>Investigation System · Version 0.1</span>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
