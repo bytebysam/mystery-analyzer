@@ -1,18 +1,34 @@
 # Mystery Analyzer
 
-**A DSA-powered detective investigation game.**
+**A detective investigation platform for exploring cases, examining evidence, and uncovering connections.**
 
-Mystery Analyzer is a web-based detective investigation project that combines data structures and algorithms with an interactive mystery-solving experience.
+Mystery Analyzer is a web-based mystery-solving experience where players investigate cases, examine evidence, question suspect accounts, and reconstruct event timelines to uncover what happened.
 
-Players investigate cases, examine evidence, analyze suspects and reconstruct event timelines to uncover the truth.
+The project uses a range of data structures and algorithms behind the scenes to organize investigation data and support different types of analysis.
 
 ## Tech Stack
 
-- **C++** — Investigation engine and game logic
-- **Data Structures & Algorithms** — Graphs, BFS, DFS, hashing, sorting and searching
-- **SQLite** — Database management
+- **C++** — Planned investigation engine and core logic
+- **SQLite** — Planned database integration
 - **HTML, CSS, JavaScript** — Web interface
-- **C++ API** — Backend communication
+- **C++ API** — Planned backend communication
+
+## Data Structures & Algorithms
+
+The investigation engine is intended to use multiple data structures, each for a specific task:
+
+| Data structure / algorithm | Intended use in Mystery Analyzer |
+|---|---|
+| **Graphs** | Represent relationships between suspects, evidence, locations, and events |
+| **Hash Tables** | Find suspects, evidence, and case records quickly using IDs or keywords |
+| **Stacks** | Support investigation backtracking and review of recently inspected items |
+| **Queues** | Manage pending leads and investigation tasks in the order they are added |
+| **Trees** | Organize case information and nested categories of evidence |
+| **Priority Queues** | Bring high-priority leads or evidence to the investigator's attention |
+| **Sorting & Searching** | Filter, find, and organize evidence, suspects, and case records |
+| **BFS & DFS** | Explore direct and indirect connections in the case relationship network |
+
+These are planned applications for the investigation engine; they will be marked as implemented as the corresponding functionality is built and tested.
 
 ## Project Structure
 
@@ -40,9 +56,9 @@ Mystery-Analyzer/
 
 - Interactive detective investigations
 - Evidence collection and management
-- Suspect profiles and motive analysis
-- Timeline reconstruction
-- Graph-based location investigation
+- Detailed suspect profiles and motive analysis
+- Witness statements and timeline reconstruction
+- Relationship exploration between case entities
 - Searchable evidence database
 - Case resolution system
 
@@ -50,11 +66,11 @@ Mystery-Analyzer/
 
 **Current stage:** Frontend prototype.
 
-The investigation engine, SQLite integration and C++ API are planned for future development.
+The investigation engine, database integration, and C++ API are planned for future development.
 
-## Project Goals
+## Project Goal
 
-The objective is to demonstrate practical applications of data structures and algorithms through an interactive detective investigation system.
+The goal is to build an interactive detective investigation system that demonstrates how different data structures and algorithms can solve practical problems within one cohesive application.
 
 ---
 
