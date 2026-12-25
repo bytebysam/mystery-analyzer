@@ -42,6 +42,18 @@ As each feature is implemented and tested, its status will be updated here.
 - Searchable case records
 - Case resolution system
 
+## Product & Design Direction
+
+Mystery Analyzer is designed to support multiple independent detective cases through one reusable investigation experience. Players select a mystery from a Case Archive, inspect its people and evidence, reconstruct events, and submit a final deduction.
+
+The relationship graph primarily powers investigation logic behind the scenes. A relationship map is an optional tool rather than the default gameplay screen; connections alone are never treated as proof.
+
+- [Figma design source](https://www.figma.com/design/GyO4a4UlVUWZHpjqwYgl1p)
+- [Design handoff and current screens](docs/design/README.md)
+- [Proposed multi-case architecture](docs/architecture/MULTI_CASE_ARCHITECTURE.md)
+
+The current primary investigation-desk design is [The Final Commit / Investigation Desk](https://www.figma.com/design/GyO4a4UlVUWZHpjqwYgl1p?node-id=8-6).
+
 ## Project Structure
 
 ```text
