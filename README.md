@@ -1,37 +1,37 @@
 # Mystery Analyzer
 
-**A detective investigation game about examining evidence, uncovering connections, and solving mysteries.**
+**A detective investigation game focused on examining evidence, uncovering connections, and solving mysteries.**
 
-Mystery Analyzer lets players investigate cases, review suspect information, examine evidence, reconstruct events, and submit a final deduction.
+Mystery Analyzer enables players to investigate cases, review suspect information, examine evidence, reconstruct events, and submit a final deduction.
 
-## Tech Stack
+## Technology Stack
 
 | Area | Technology | Status |
 |---|---|---|
-| Frontend | HTML, CSS, JavaScript | Prototype exists |
-| Backend | Python, Django | Selected; setup pending |
-| API | Django REST Framework | Planned |
-| Database | SQLite | Planned for initial development |
+| Frontend | HTML, CSS, JavaScript | Initial prototype |
+| Backend | Python, Django | Initial project structure added |
+| API | Django REST Framework | Configured; integration pending |
+| Database | SQLite | Configured; migrations pending |
 
-The earlier C++ command-line program is a basic prototype and is no longer the planned backend. The project is transitioning to Python and Django; the migration is not yet implemented.
+The initial C++ command-line application established an early project prototype. Development is now proceeding with Python and Django as the backend platform.
 
 ## Investigation Systems
 
-These are planned engineering components, not completed features:
+The following components are planned and have not yet been fully implemented:
 
-| Concept | Intended use |
+| Concept | Intended application |
 |---|---|
-| Graphs | Model connections between people, evidence, places, and events |
-| Dictionaries / hash maps | Find case records and entities by ID |
+| Graphs | Model connections between people, evidence, locations, and events |
+| Dictionaries / hash maps | Retrieve case records and entities by ID |
 | Sets | Track discovered evidence and prevent duplicates |
 | Queues | Process pending leads and investigation tasks |
 | Stacks | Support investigation history and backtracking |
-| Priority queues / heaps | Prioritise leads when useful to gameplay |
-| Trees | Organise genuinely hierarchical case information |
-| Searching and sorting | Find records and reconstruct ordered timelines |
-| BFS and DFS | Explore case relationships |
+| Priority queues / heaps | Prioritise leads when appropriate |
+| Trees | Organise hierarchical case information |
+| Searching and sorting | Retrieve records and organise timelines |
+| BFS and DFS | Explore relationships within a case |
 
-We'll introduce each structure only when it supports a real investigation feature.
+Each structure will be introduced where it supports a defined investigation feature.
 
 ## Planned Features
 
@@ -43,9 +43,9 @@ We'll introduce each structure only when it supports a real investigation featur
 - Optional relationship exploration
 - Investigation progress and final deductions
 
-## Product & Design
+## Product and Design
 
-The main experience is an investigation desk, not a data-structure visualiser. The relationship map is an optional tool; a connection between two entities is not proof by itself.
+The primary experience is an investigation desk. The relationship map is an optional tool; a connection between two entities does not constitute proof by itself.
 
 - [Figma design source](https://www.figma.com/design/GyO4a4UlVUWZHpjqwYgl1p)
 - [Design handoff](docs/design/README.md)
@@ -55,7 +55,10 @@ The main experience is an investigation desk, not a data-structure visualiser. T
 
 ```text
 Mystery-Analyzer/
-├── backend/                 # Planned Django application
+├── backend/
+│   ├── config/
+│   ├── core/
+│   ├── manage.py
 │   └── requirements.txt
 ├── frontend/
 │   ├── index.html
@@ -66,7 +69,7 @@ Mystery-Analyzer/
 │   ├── architecture/
 │   └── design/
 ├── src/
-│   └── main.cpp             # Legacy C++ prototype
+│   └── main.cpp             # Initial C++ prototype
 ├── tests/
 ├── .gitignore
 └── README.md
@@ -74,13 +77,13 @@ Mystery-Analyzer/
 
 ## Development Status
 
-**Current stage:** Early prototype and backend migration planning.
+**Current stage:** Initial prototype and backend development.
 
-The existing frontend and basic C++ menu are prototypes. Django setup, database models, investigation systems, and frontend integration are still to be built.
+The frontend and initial C++ command-line application are project prototypes. The initial Django project structure and health endpoint have been added. Local execution and endpoint validation are pending. Database models, investigation systems, and frontend integration remain under development.
 
 ## Goal
 
-Build a reusable detective investigation application where players examine evidence, compare accounts, reconstruct events, and reach defensible conclusions.
+Build a reusable detective investigation application in which players examine evidence, compare accounts, reconstruct events, and reach defensible conclusions.
 
 ---
 
