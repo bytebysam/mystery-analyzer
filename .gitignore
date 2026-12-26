@@ -1,18 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Compiled files
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Environment variables
+.env
+.env.*
+
+# Compiled / legacy C++
 *.exe
 *.o
 *.obj
 
-# Build directories
+# Build output
 build/
 bin/
 dist/
 
-# IDE settings
+# IDE and OS
 .vscode/
-
-# Operating system files
+.idea/
 .DS_Store
 Thumbs.db
 
