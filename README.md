@@ -1,72 +1,72 @@
 # Mystery Analyzer
 
-**A detective investigation platform for exploring cases, examining evidence, and uncovering connections.**
+**A detective investigation game about examining evidence, uncovering connections, and solving mysteries.**
 
-Mystery Analyzer is a mystery-solving application in which players investigate cases, review evidence, examine suspect information, and reconstruct events to uncover what happened.
+Mystery Analyzer lets players investigate cases, review suspect information, examine evidence, reconstruct events, and submit a final deduction.
 
 ## Tech Stack
 
-### Current prototype
-- **C++** — Basic command-line application and investigation menu
-- **HTML, CSS, JavaScript** — Frontend prototype
+| Area | Technology | Status |
+|---|---|---|
+| Frontend | HTML, CSS, JavaScript | Prototype exists |
+| Backend | Python, Django | Selected; setup pending |
+| API | Django REST Framework | Planned |
+| Database | SQLite | Planned for initial development |
 
-### Planned integration
-- **SQLite** — Persistent storage for cases, suspects, evidence, and investigation records
-- **C++ investigation engine** — Core investigation logic and data processing
-- **C++ API** — Communication between the frontend and investigation engine
+The earlier C++ command-line program is a basic prototype and is no longer the planned backend. The project is transitioning to Python and Django; the migration is not yet implemented.
 
-## Data Structures & Algorithms
+## Investigation Systems
 
-The following structures and algorithms are planned for the investigation engine. They are not all implemented in the current prototype yet.
+These are planned engineering components, not completed features:
 
-| Data structure / algorithm | Planned application |
+| Concept | Intended use |
 |---|---|
-| **Graphs** | Model connections between suspects, evidence, locations, and events |
-| **Hash Tables** | Quickly look up case records, suspects, and evidence by ID |
-| **Stacks** | Support backtracking through previously explored leads |
-| **Queues** | Manage pending leads and investigation tasks |
-| **Trees** | Organize case information and hierarchical evidence categories |
-| **Priority Queues** | Prioritize leads based on investigation relevance |
-| **Sorting & Searching** | Find, filter, and organize case records |
-| **BFS & DFS** | Explore direct and indirect relationships in the case network |
+| Graphs | Model connections between people, evidence, places, and events |
+| Dictionaries / hash maps | Find case records and entities by ID |
+| Sets | Track discovered evidence and prevent duplicates |
+| Queues | Process pending leads and investigation tasks |
+| Stacks | Support investigation history and backtracking |
+| Priority queues / heaps | Prioritise leads when useful to gameplay |
+| Trees | Organise genuinely hierarchical case information |
+| Searching and sorting | Find records and reconstruct ordered timelines |
+| BFS and DFS | Explore case relationships |
 
-As each feature is implemented and tested, its status will be updated here.
+We'll introduce each structure only when it supports a real investigation feature.
 
 ## Planned Features
 
-- Interactive detective investigations
+- Multiple independent detective cases
+- Case archive and case briefings
+- Suspect profiles and witness statements
 - Evidence collection and review
-- Suspect profiles and motive analysis
-- Witness statements and timeline reconstruction
-- Relationship exploration between case entities
-- Searchable case records
-- Case resolution system
+- Timeline reconstruction
+- Optional relationship exploration
+- Investigation progress and final deductions
 
-## Product & Design Direction
+## Product & Design
 
-Mystery Analyzer is designed to support multiple independent detective cases through one reusable investigation experience. Players select a mystery from a Case Archive, inspect its people and evidence, reconstruct events, and submit a final deduction.
-
-The relationship graph primarily powers investigation logic behind the scenes. A relationship map is an optional tool rather than the default gameplay screen; connections alone are never treated as proof.
+The main experience is an investigation desk, not a data-structure visualiser. The relationship map is an optional tool; a connection between two entities is not proof by itself.
 
 - [Figma design source](https://www.figma.com/design/GyO4a4UlVUWZHpjqwYgl1p)
-- [Design handoff and current screens](docs/design/README.md)
-- [Proposed multi-case architecture](docs/architecture/MULTI_CASE_ARCHITECTURE.md)
+- [Design handoff](docs/design/README.md)
+- [Multi-case architecture](docs/architecture/MULTI_CASE_ARCHITECTURE.md)
 
-The current primary investigation-desk design is [The Final Commit / Investigation Desk](https://www.figma.com/design/GyO4a4UlVUWZHpjqwYgl1p?node-id=8-6).
-
-## Project Structure
+## Repository Structure
 
 ```text
 Mystery-Analyzer/
+├── backend/                 # Planned Django application
+│   └── requirements.txt
 ├── frontend/
 │   ├── index.html
 │   ├── case.html
 │   ├── style.css
 │   └── script.js
+├── docs/
+│   ├── architecture/
+│   └── design/
 ├── src/
-│   └── main.cpp
-├── include/
-├── database/
+│   └── main.cpp             # Legacy C++ prototype
 ├── tests/
 ├── .gitignore
 └── README.md
@@ -74,15 +74,14 @@ Mystery-Analyzer/
 
 ## Development Status
 
-**Current stage:** Early prototype.
+**Current stage:** Early prototype and backend migration planning.
 
-The current C++ program provides a basic command-line menu. The richer investigation workflow, data-structure implementations, and database integration are under development.
+The existing frontend and basic C++ menu are prototypes. Django setup, database models, investigation systems, and frontend integration are still to be built.
 
-## Project Goal
+## Goal
 
-To build a practical detective investigation application that uses multiple data structures and algorithms to organize information, explore relationships, and help players reason through a mystery.
+Build a reusable detective investigation application where players examine evidence, compare accounts, reconstruct events, and reach defensible conclusions.
 
 ---
 
-**Author:** bytebysam  
 **Repository:** [Mystery Analyzer](https://github.com/bytebysam/mystery-analyzer)
