@@ -1,59 +1,77 @@
-# Multi-Case Architecture (Proposed)
+# Multi-Case Architecture
 
 ## Goal
 
-Support multiple independent mysteries using one reusable application and investigation engine. A new case should primarily require new case content and a validated solution, not a fork or rewrite of the application.
+Support multiple independent mysteries through one reusable application. Adding a case should primarily require new case content and a validated solution, not a rewrite of the application.
 
-## Player flow
+## Player Flow
 
 1. **Case Archive** — browse available, locked, in-progress, and solved cases.
-2. **Case briefing** — read the premise, setting, known facts, and investigation objective.
+2. **Case Briefing** — read the premise, setting, known facts, and objective.
 3. **Investigation Desk** — inspect people, evidence, locations, witness accounts, digital records, and the timeline.
-4. **Optional relationship exploration** — inspect relevant connections when the player chooses to; this is not the default home screen.
-5. **Final deduction** — submit a culprit/theory and support it with case evidence.
+4. **Optional Relationship Map** — explore relevant connections when useful.
+5. **Final Deduction** — submit a theory and support it with case evidence.
 
-## Case boundary
+## Case Data
 
-Every case is an independent content boundary. A case should own:
+Each case should own:
 
-- Case metadata: stable ID, title, synopsis, setting, date, difficulty, estimated duration, and status.
-- Narrative: premise, scenes, facts disclosed to the player, and progression/unlock conditions.
-- Entities: people, locations, organisations, and other case-specific subjects.
-- Evidence: physical evidence, statements, and digital records, each with provenance and availability.
+- Metadata: ID, title, synopsis, setting, date, difficulty, and status.
+- Narrative: premise, scenes, facts, and progression conditions.
+- Entities: people, locations, organisations, and other subjects.
+- Evidence: physical evidence, statements, and digital records with provenance.
 - Events: timeline entries with time precision and source references.
-- Relationships: typed, sourced links between case entities.
-- Contradictions and leads: explainable references to the exact facts/statements in conflict.
-- Solution: the validated conclusion and the evidence needed to justify it.
+- Relationships: typed, sourced links between entities.
+- Leads and contradictions: references to the facts or statements involved.
+- Solution: validated conclusion and supporting evidence.
 
-All entity and evidence identifiers should be scoped to a case (for example, `case_id + entity_id`) so records from separate mysteries cannot accidentally connect.
+Identifiers must be scoped to a case so records from different mysteries cannot accidentally connect.
 
-## Shared engines (proposed responsibilities)
+## Backend Direction
 
-| Engine | Responsibility |
+**Selected direction:** Python + Django, with Django REST Framework for API endpoints and SQLite for the initial database.
+
+The existing C++ command-line program is a legacy prototype, not the planned backend. The Django migration has been selected but is not implemented yet.
+
+## Planned Application Responsibilities
+
+| Component | Responsibility |
 |---|---|
-| Case Manager | Load, list, validate, and track player progress for cases |
-| Story/Progression Engine | Control narrative reveals and investigation milestones |
-| Evidence Engine | Retrieve and organise evidence with provenance |
-| Relationship Engine | Build and query case-scoped entity relationships |
-| Timeline Engine | Order events and expose timing gaps or conflicts |
-| Contradiction Engine | Compare sourced claims and identify explainable conflicts |
-| Deduction Evaluator | Evaluate a player's submitted theory against the case's validated solution and supporting evidence |
+| Case management | List, load, and track cases |
+| Evidence management | Retrieve and organise evidence with provenance |
+| Relationship system | Query case-scoped connections |
+| Timeline system | Order events and expose timing conflicts |
+| Contradiction system | Compare sourced claims and explain conflicts |
+| Progression system | Control narrative reveals and milestones |
+| Deduction evaluator | Check a submitted theory against the validated solution |
 
-The graph is an implementation detail for much of the experience. A relationship should never be presented as proof merely because two nodes are connected. Leads must retain links to their source evidence and be explainable to the player.
+## Data Structures
 
-## UI structure
+Choose structures based on actual gameplay needs:
 
-- **Case Archive:** the entry point for multiple mysteries.
-- **Investigation Desk:** reusable primary gameplay layout.
-- **Entity/evidence detail views:** reusable views populated from the selected case.
-- **Timeline:** case-scoped event reconstruction.
-- **Relationship Map:** optional advanced view, opened intentionally.
-- **Final Deduction:** the player's conclusion and evidence justification.
+- Dictionaries and sets for lookup and discovery tracking.
+- Graphs for sourced relationships between case entities.
+- Queues for pending investigation tasks.
+- Stacks for investigation history and backtracking.
+- Priority queues when lead prioritisation has clear rules.
+- Trees only for information that is genuinely hierarchical.
+- Sorting and searching for timelines and case records.
 
-## Initial case
+A relationship alone is never proof. Leads must retain references to their source evidence and be explainable to the player.
 
-**Case 001 — The Final Commit** is the current design case: a computer science student, Arin Malhotra, is found dead in a college computer lab in 2014. The case's final narrative, evidence, and solution should be authored and validated as case data; UI placeholder entries are not canonical story facts.
+## Interface
 
-## Implementation status
+- Case Archive
+- Investigation Desk
+- Entity and evidence detail views
+- Timeline
+- Optional Relationship Map
+- Final Deduction
 
-This document describes the proposed product and architecture. It is not evidence that these engines or the multi-case data model have been implemented. Keep implementation status updated as code is added and tested.
+## Initial Case
+
+**Case 001 — The Final Commit** is the current design case: a computer science student, Arin Malhotra, is found dead in a college computer lab in 2014. The final narrative, evidence, and solution must be authored and validated as case data; UI placeholders are not canonical story facts.
+
+## Implementation Status
+
+This document describes the planned architecture. Django, the database models, and the investigation engines are not implemented yet. Update this section as features are built and tested.
