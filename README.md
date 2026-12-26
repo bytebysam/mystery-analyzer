@@ -8,12 +8,12 @@ Mystery Analyzer enables players to investigate cases, review suspect informatio
 
 | Area | Technology | Status |
 |---|---|---|
-| Frontend | HTML, CSS, JavaScript | Initial prototype |
-| Backend | Python, Django | Initial project structure added |
+| Frontend | HTML, CSS, JavaScript | Initial implementation |
+| Backend | Python, Django | Current development direction |
 | API | Django REST Framework | Configured; integration pending |
 | Database | SQLite | Configured; migrations pending |
 
-The initial C++ command-line application established an early project prototype. Development is now proceeding with Python and Django as the backend platform.
+Initially, backend development was being carried out in C++. The project is now transitioning to Python and Django.
 
 ## Investigation Systems
 
@@ -69,7 +69,7 @@ Mystery-Analyzer/
 │   ├── architecture/
 │   └── design/
 ├── src/
-│   └── main.cpp             # Initial C++ prototype
+│   └── main.cpp             # Earlier C++ implementation
 ├── tests/
 ├── .gitignore
 └── README.md
@@ -77,9 +77,9 @@ Mystery-Analyzer/
 
 ## Development Status
 
-**Current stage:** Initial prototype and backend development.
+**Current stage:** Backend transition and application development.
 
-The frontend and initial C++ command-line application are project prototypes. The initial Django project structure and health endpoint have been added. Local execution and endpoint validation are pending. Database models, investigation systems, and frontend integration remain under development.
+The project was initially being developed in C++. Backend development is now moving to Python and Django. The initial Django project structure and health endpoint have been added. Local execution and endpoint validation are pending. Database models, investigation systems, and frontend integration remain under development.
 
 ## Goal
 
