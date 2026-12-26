@@ -1,8 +1,8 @@
 # Mystery Analyzer
 
-**A detective investigation game focused on examining evidence, uncovering connections, and solving mysteries.**
+**Mystery Analyzer** is a detective investigation game focused on examining evidence, comparing accounts, and solving interconnected mysteries.
 
-Mystery Analyzer enables players to investigate cases, review suspect information, examine evidence, reconstruct events, and submit a final deduction.
+Players investigate cases by reviewing people, statements, physical and digital evidence, and event timelines before forming a final deduction. The application is being developed around reusable case data and an investigation workflow, with Python and Django now guiding backend development.
 
 ## Technology Stack
 
