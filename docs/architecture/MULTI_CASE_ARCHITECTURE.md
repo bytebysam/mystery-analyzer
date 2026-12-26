@@ -29,9 +29,9 @@ Identifiers must be scoped to a case so records from different mysteries cannot 
 
 ## Backend Direction
 
-**Selected direction:** Python and Django, with Django REST Framework for API endpoints and SQLite as the initial database.
+**Current direction:** Python and Django, with Django REST Framework for API endpoints and SQLite as the initial database.
 
-The initial C++ command-line application established an early project prototype. It is not the planned backend platform. Backend development is proceeding with Django; local execution and validation are pending.
+Initially, backend development was being carried out in C++. The project is now transitioning to Python and Django. The initial Django project structure has been added; local execution and validation are pending.
 
 ## Planned Application Responsibilities
 
@@ -74,4 +74,4 @@ A relationship alone is never proof. Leads must retain references to their sourc
 
 ## Implementation Status
 
-This document describes the planned architecture. The initial Django project structure has been added; local validation, database models, and investigation engines remain pending. Update this section as features are implemented and tested.
+This document describes the planned architecture. The project is transitioning from C++ to Python and Django. The initial Django project structure has been added; local validation, database models, and investigation engines remain pending. Update this section as features are implemented and tested.
